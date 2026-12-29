@@ -69,7 +69,6 @@ network_g:
   upsampler: 'pixelshuffledirect'
   resi_connection: '1conv'
   use_checkpoint: false
-# "C:\Joey\PFT-SR-master\experiments\pretrained_models\102_PFT_light_SRx3_finetune(DFE).pth"
 # path
 path:
   pretrain_network_g: experiments/pretrained_models/102_SFMformer_SRx3_finetune.pth

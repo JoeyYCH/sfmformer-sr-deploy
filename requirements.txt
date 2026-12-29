@@ -6,3 +6,6 @@ psutil
 einops
 pywavelets
 fairscale
+torchvision
+pyyaml
+tqdm

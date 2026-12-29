@@ -1,6 +1,6 @@
 
 # general settings
-name: 101_SFMformer_SRx2_scratch_3
+name: 101_SFMformer_SRx2_scratch
 model_type: SFMformerModel
 scale: 2
 num_gpu: 1
