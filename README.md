@@ -14,7 +14,7 @@ PyTorch first — pick the build for your machine:
 pip install torch torchvision
 
 # Raspberry Pi / CPU-only
-pip install torch --index-url https://download.pytorch.org/whl/cpu
+pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
 ```
 
 Then the rest:
