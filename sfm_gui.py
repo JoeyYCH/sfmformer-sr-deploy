@@ -63,6 +63,8 @@ CHECKPOINT_MAP = {
     3: '102_SFMformer_SRx3_finetune.pth',
     4: '103_SFMformer_SRx4_finetune.pth',
 }
+PARAMS_M = {2: '0.97', 3: '0.98', 4: '0.99'}   # parameter count in millions
+
 BENCHMARKS = ['Set5', 'Set14', 'B100', 'Urban100', 'Manga109']
 
 IS_PI = 'arm' in platform.machine().lower() or 'aarch64' in platform.machine().lower()
@@ -1184,7 +1186,8 @@ class MainWindow(QMainWindow):
         model_box = QGroupBox('Model')
         mb = QVBoxLayout(model_box)
         mb.addWidget(QLabel('<b>SFMformer</b> (lightweight)'))
-        mb.addWidget(QLabel('Params: 0.97 M'))
+        self.lbl_params = QLabel(f'Params: {PARAMS_M[self.scale]} M')
+        mb.addWidget(self.lbl_params)
         mb.addWidget(QLabel('Precision: FP32'))
         backend = 'PyTorch CPU' if DEVICE == 'cpu' else 'PyTorch CUDA'
         mb.addWidget(QLabel(f'Backend: {backend}'))
@@ -1274,6 +1277,7 @@ class MainWindow(QMainWindow):
     # ---------------- Actions ----------------
     def _set_scale(self, s):
         self.scale = s
+        self.lbl_params.setText(f'Params: {PARAMS_M[s]} M')
 
     def _set_busy(self, busy: bool):
         for b in (self.btn_add_files, self.btn_add_folder, self.btn_clear,

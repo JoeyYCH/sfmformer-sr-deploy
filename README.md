@@ -1,6 +1,6 @@
 # SFMformer-SR Deploy
 
-Deployment of **SFMformer** — a lightweight (0.97M-parameter) Transformer for single-image super-resolution. Runs on a GPU (Windows/Linux) or CPU-only on edge devices such as the Raspberry Pi 5; the same code auto-selects the device.
+Deployment of **SFMformer** — a lightweight Transformer (0.97M to 0.99M parameters, depending on the scale) for single-image super-resolution. Runs on a GPU (Windows/Linux) or CPU-only on edge devices such as the Raspberry Pi 5; the same code auto-selects the device.
 
 This repository is the inference / deployment interface for the main SFMformer project: [JoeyYCH/SFMformer](https://github.com/JoeyYCH/SFMformer). See that repo for the training code, full benchmark results, and the paper.
 
